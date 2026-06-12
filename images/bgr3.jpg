@@ -1,0 +1,535 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- CSRF token -->
+    <meta name="csrf-token" content="czFwazXbLbc8WsR9bYmmaIuEr1mHv3OunimNoJ4v">
+
+    <title>Chơi Game Pikachu cổ điển online miễn phí</title>
+    <meta name="description" content="Chơi Game Pikachu cổ điển hay Pikachu Online là game được yêu thích nhất hiện nay đối với dân văn phòng.Tải game pikachu về điện thoại,máy tính."/>
+    <meta property="og:title" content="Chơi Game Pikachu cổ điển online miễn phí" />
+    <meta property="og:description" content="Chơi Game Pikachu cổ điển hay Pikachu Online là game được yêu thích nhất hiện nay đối với dân văn phòng.Tải game pikachu về điện thoại,máy tính." />
+    <meta property="og:url" content="https://pikachu.123-games.org" />
+    <meta property="og:site_name" content="Chơi game Pikachu" />
+    <meta property="og:image" content="https://pikachu.123-games.org/pikachu.png" />
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+    <!-- Bootstrap 4.5.2 -->
+      <link rel="shortcut icon" href="https://pikachu.123-games.org/images/favicon.png" type="image/x-icon"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+          integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://pikachu.123-games.org/css/main.css">
+    <!-- Hotjar Tracking Code for https://pikachu.123-games.org/ -->
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:3372898,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+</script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-178031100-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-178031100-2');
+</script>
+
+     <!-- PWA Config -->
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/pwa/152.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/pwa/152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/pwa/180.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/pwa/167.png"> 
+<meta name="theme-color" content="#4267B2">
+
+    <style>
+      @media  only screen and (max-width: 600px) {
+ .add-button {
+    display: block;
+    /*width: 100%;*/
+    position: fixed;
+    bottom: 20px;
+    z-index: 1000;
+    left: 10%;
+}
+.PWA_Content {
+    background-color: #ffffff;
+    text-align: justify;
+    line-height: 16px;
+    width: 300px;
+    border: 1px solid #a7a7a7;
+}
+.PWA_close {
+    position: relative;
+    text-align: right;
+    top: 31px;
+    right: 2px;
+    width: 300px;
+}
+.PWA_Content_title {
+    background-color: #D52025;
+    line-height: 31px;
+    text-align: center;
+    font-weight: bold;
+    color: #FFF;
+    }
+
+}
+@media  only screen and (min-width: 600px) {
+.add-button {
+    display: block;
+    /*width: 100%;*/
+    position: fixed;
+    bottom: 20px;
+    z-index: 1000;
+    left: 28%;
+}
+
+.PWA_close {
+    position: relative;
+    text-align: right;
+    top: 31px;
+    right: 2px;
+    width: 800px;
+}
+
+.PWA_Content {
+    background-color: #ffffff;
+    text-align: justify;
+    line-height: 16px;
+    width: 800px;
+    border: 1px solid #a7a7a7;
+}
+.PWA_Content_title {
+    background-color: #D52025;
+    line-height: 31px;
+    text-align: center;
+    font-weight: bold;
+    color: #FFF;
+    }
+}
+
+
+.menuBarWos { position: fixed; top:1px; left: 2px; visibility: hidden;}
+
+.button-home {
+    width: 28px;
+    height: 28px;   
+    background: url("https://static.tintuc.com.vn/cfmedia/images/homexx.png") no-repeat;
+    display: inline-block;
+    padding-left: 0px;
+    margin-left: 0px;
+    border-radius: 5px;
+}
+.button-back {
+    width: 28px;
+    height: 28px;   
+    background: url("https://static.tintuc.com.vn/cfmedia/images/menu/back_hover.png") no-repeat;
+    display: inline-block;
+    padding-left: 0px;
+    margin-left: 0px;
+    border-radius: 5px;
+}
+.button-back:hover {
+    background: url("https://static.tintuc.com.vn/cfmedia/images/menu/back_on.png") no-repeat;
+    border-radius: 5px;
+}
+
+.button-foward {
+    width: 28px;
+    height: 28px;
+    background: url("https://static.tintuc.com.vn/cfmedia/images/menu/foward_hover.png") no-repeat;
+    display: inline-block;
+    border-radius: 5px;
+}
+.button-foward:hover {
+    background: url("https://static.tintuc.com.vn/cfmedia/images/menu/foward_on.png") no-repeat;
+    border-radius: 5px;
+}
+
+.button-f5 {
+    width: 28px;
+    height: 28px;
+    background: url("https://static.tintuc.com.vn/cfmedia/images/menu/f5_hover.png") no-repeat;
+    display: inline-block;
+    border-radius: 5px;
+}
+.button-f5:hover {
+    background: url("https://static.tintuc.com.vn/cfmedia/images/menu/f5.png") no-repeat;
+    border-radius: 5px;
+}  
+</style>
+
+<!-- PWA Js -->
+<script>
+function setCookiePWA(cname, cvalue, exdays) {
+  var d = new Date();
+  d.setTime(d.getTime() + (exdays*24*60*60*1000));
+  var expires = "expires="+ d.toUTCString();
+  document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+}
+
+function getCookiePWA(cname) {
+  var name = cname + "=";
+  var decodedCookie = decodeURIComponent(document.cookie);
+  var ca = decodedCookie.split(';');
+  for(var i = 0; i <ca.length; i++) {
+    var c = ca[i];
+    while (c.charAt(0) == ' ') {
+      c = c.substring(1);
+    }
+    if (c.indexOf(name) == 0) {
+      return c.substring(name.length, c.length);
+    }
+  }
+  return "";
+}
+
+var url_string = window.location;
+var url = new URL(url_string);
+var sourcePWA = url.searchParams.get("utm_source");
+
+if(getCookiePWA('isPWA') != '1') {    
+    if(sourcePWA != null && sourcePWA.indexOf("PWA") > 0) {
+        setCookiePWA('isPWA', '1', 365);    
+    }
+}
+
+// request save log
+if(sourcePWA.indexOf("PWA") > 0) {
+    var PWAHttpLog = new XMLHttpRequest();
+    var pwaurlLog='https://pikachu.123-games.org/logs/index.php?device=PC_gamevui&act=logs';
+    PWAHttpLog.open("GET", pwaurlLog);
+    PWAHttpLog.send(); 
+    
+    if(getCookiePWA('pwaUser') == null || getCookiePWA('pwaUser') == "") {
+        var user_cookie_pwa = Math.random();
+        setCookiePWA('pwaUser', user_cookie_pwa, 1825);
+    }           
+}
+</script>  
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9712991236893533"
+     crossorigin="anonymous"></script>    
+</head>
+<body class="container-fluid">
+       <header class="main-header col-md-12">
+
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9712991236893533"
+     crossorigin="anonymous"></script>
+<!-- 123gameorg_dapung -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-9712991236893533"
+     data-ad-slot="6616616414"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+ 
+    </header>
+<div class="wrapper row">
+
+ 
+    <!-- Left side column. contains the logo and sidebar -->
+    <aside class="main-sidebar col-md-3">
+        <!-- sidebar: style can be found in sidebar.less -->
+        <section class="sidebar">
+                <div class="col-md-12 col-sm-12 col-xs-12 pull-left">
+                    <div class="row ItemNews ClearfixVnn">
+                <a href="https://pikachu.123-games.org/redirect" class="btn btn-primary"><i class="fab fa-facebook-f"></i> Login with Facebook</a>
+            </div>
+        
+        <div class="box list-new">
+            <div class="box-head">
+                <h4><i class="fas fa-gamepad"></i> Game Liên quan</h4>
+            </div>
+            <div>
+                <div class="list-new-vnn">
+ <a href="https://daovang.123-games.org">
+                            <div class="row ItemNews ClearfixVnn">
+                                <div class="col-md-3 col-xs-5">
+                                    <img src="https://daovang.123-games.org/pwa/96x96.png" alt="Đào vàng"/>
+                                </div>
+                                <div class="col-md-9 col-xs-7">
+                                        <span class="f-14 l-h-20 d-ib va-top">
+                                    <h3 class="name_game">
+                                        Đào vàng
+                                    </h3>
+                                        </span>
+                                </div>
+                            </div>
+                        </a>
+                                            <a href="https://daovang.123-games.org">
+                            <div class="row ItemNews ClearfixVnn">
+                                <div class="col-md-3 col-xs-5">
+                                    <img src="https://kimcuong.123-games.org/pwa/96x96.png" alt="Kim cương"/>
+                                </div>
+                                <div class="col-md-9 col-xs-7">
+                                        <span class="f-14 l-h-20 d-ib va-top">
+                                    <h3 class="name_game">
+                                        Kim cương
+                                    </h3>
+                                        </span>
+                                </div>
+                            </div>
+                        </a>
+                                            <a href="https://datbom.123-games.org">
+                            <div class="row ItemNews ClearfixVnn">
+                                <div class="col-md-3 col-xs-5">
+                                    <img src="https://datbom.123-games.org/pwa/96x96.png" alt="Đặt Bom"/>
+                                </div>
+                                <div class="col-md-9 col-xs-7">
+                                        <span class="f-14 l-h-20 d-ib va-top">
+                                    <h3 class="name_game">
+                                        Đặt Bom
+                                    </h3>
+                                        </span>
+                                </div>
+                            </div>
+                        </a>
+                                            <a href="https://cotuong.123-games.org">
+                            <div class="row ItemNews ClearfixVnn">
+                                <div class="col-md-3 col-xs-5">
+                                    <img src="https://cotuong.123-games.org/pwa/96x96.png" alt="Cờ tướng"/>
+                                </div>
+                                <div class="col-md-9 col-xs-7">
+                                        <span class="f-14 l-h-20 d-ib va-top">
+                                    <h3 class="name_game">
+                                        Cờ tướng
+                                    </h3>
+                                        </span>
+                                </div>
+                            </div>
+                        </a>
+                                            <a href="https://pikachu.123-games.org">
+                            <div class="row ItemNews ClearfixVnn">
+                                <div class="col-md-3 col-xs-5">
+                                    <img src="https://pikachu.123-games.org/pwa/96x96.png" alt="Pikachu"/>
+                                </div>
+                                <div class="col-md-9 col-xs-7">
+                                        <span class="f-14 l-h-20 d-ib va-top">
+                                    <h3 class="name_game">
+                                        Pikachu
+                                    </h3>
+                                        </span>
+                                </div>
+                            </div>
+                        </a>
+                                     
+                                            <a href="https://lines98.123-games.org">
+                            <div class="row ItemNews ClearfixVnn">
+                                <div class="col-md-3 col-xs-5">
+                                    <img src="https://lines98.123-games.org/pwa/96x96.png" alt="Lines 98"/>
+                                </div>
+                                <div class="col-md-9 col-xs-7">
+                                        <span class="f-14 l-h-20 d-ib va-top">
+                                    <h3 class="name_game">
+                                        Lines 98
+                                    </h3>
+                                        </span>
+                                </div>
+                            </div>
+                        </a>
+                                            <a href=" https://taivideotiktok.123-games.org/">
+                            <div class="row ItemNews ClearfixVnn">
+                                <div class="col-md-3 col-xs-5">
+                                    <img src=" https://taivideotiktok.123-games.org/pwa/96x96.png" alt="Tải video tiktok"/>
+                                </div>
+                                <div class="col-md-9 col-xs-7">
+                                        <span class="f-14 l-h-20 d-ib va-top">
+                                    <h3 class="name_game">
+                                        Tải video tiktok
+                                    </h3>
+                                        </span>
+                                </div>
+                            </div>
+                        </a>
+                    
+
+                </div>
+           <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9712991236893533"
+     crossorigin="anonymous"></script>
+<!-- 123gameorg_dapung -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-9712991236893533"
+     data-ad-slot="6616616414"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+            </div>
+        </div>
+
+    </div>
+        </section>
+
+        <!-- /.sidebar -->
+    </aside>
+
+    <!-- Content Wrapper. Contains page content -->
+    <div class="content-wrapper col-md-9">
+        <!-- Main content -->
+        <section class="content">
+                <div class="col-md-12 col-sm-12 col-xs-12 pull-right">
+         <iframe src="https://pikachu.123-games.org/choi-online/choi-online-9-level-basic.php" width="100%" height="620px" scrolling="no"
+                    frameborder="NO"></iframe>
+    </div>
+        </section>
+        <!-- /.content -->
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9712991236893533"
+     crossorigin="anonymous"></script>
+<!-- 123gameorg_dapung -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-9712991236893533"
+     data-ad-slot="6616616414"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+    <script async src="https://cse.google.com/cse.js?cx=6ba19d362461df833">
+</script>
+<div scrolling="no" frameborder="0" allowtransparency="true" class="gcse-search"></div>
+<h1>Chơi Game Pikachu</h1>
+<p><b>Pikachu là một ví dụ điển hình trong loạt game tinh mắt với lối chơi đơn giản.</b></p>
+
+<p><b>Game Pikachu</b><span style="font-weight: 400;"> là một game kinh điển được chuyển thể từ bộ phim hoạt hình Pokemon của Nhật Bản. Các hình ảnh trong game là những con thú được hư cấu và được tạo bởi Satoshi Tajiri.</span></p>
+
+<p><b>Game Pikachu</b><span style="font-weight: 400;"> có lối chơi khá dễ, bạn chỉ cần nối cặp </span><b>Pikachu </b><span style="font-weight: 400;">giống nhau sao cho các đường thẳng không quá ba đường gấp khúc. Không cần kết nối mạng, chỉ cần </span><b>cài đặt Pikachu</b><span style="font-weight: 400;"> vào máy là bạn đã có thể giải trí bất cứ lúc nào. Đây là một trò chơi không hề nhàm chán.</span></p>
+
+<p><span style="font-weight: 400;">Từ khi ra mắt đến nay, đây luôn là tựa game văn phòng thu hút rất nhiều người chơi. Ở </span><b>game Pikachu cổ điển</b><span style="font-weight: 400;">, bạn sẽ được cấp 10 mạng, số mạng sẽ bị trừ khi trên màn hình chỉ còn một cặp giống nhau duy nhất. Đừng nghĩ 10 mạng là nhiều, vì rất có thể bạn sẽ hết mạng trước khi hoàn thành hết các level đấy!</span></p>
+
+<p><span style="font-weight: 400;">Để </span><b>chơi game Pikachu</b><span style="font-weight: 400;"> đạt được điểm số cao thì không đơn giản chút nào, đòi hỏi bạn phải tính toán khéo léo và lựa chọn nước đi hợp lý. Khi bắt đầu trò chơi, bạn hãy nhìn lướt qua một lượt để ghi nhớ vị trí của chúng, rồi nhanh nhẹn tìm những cặp hình giống nhau mà không mất quá nhiều thời gian. Vì mỗi một level sẽ có vô số cặp hình Pikachu nên bạn rất dễ bị hoa mắt, dẫn đến việc cho dù cặp Pikachu đó có dễ nhìn ra thì bạn vẫn không nhìn ra được. </span>
+<p><span style="font-weight: 400;">Trong trò chơi </span><b>tìm hình giống nhau Pikachu</b><span style="font-weight: 400;">, mỗi level sẽ có thời gian chơi nhất định, bạn cần bình tĩnh để việc tìm ra cặp giống nhau không trở nên khó khăn hơn. Chơi Pikachu quan trọng nhất là phải nhanh tay tinh mắt và biết cân nhắc nước đi.</span></p>
+
+<p><span style="font-weight: 400;">Bạn hoàn toàn có thể </span><b>tải game Pikachu miễn phí</b><span style="font-weight: 400;"> về máy và chơi offline vô tư. Hiện nay đã có rất nhiều phiên bản game </span><b>Pikachu </b><span style="font-weight: 400;">khác nhau, nhưng nhìn chung cách chơi đều như vậy, có khác là khác ở giao diện. Thay vì là những chú </span><b>Pokemon </b><span style="font-weight: 400;">cổ điển, bạn cũng có thể tìm các bản có hình thù khác như trái cây, đồ uống… </span></p>
+
+<p><span style="font-weight: 400;">Không nói quá khi cho rằng </span><b>Pikachu </b><span style="font-weight: 400;">là tựa game gắn liền với tuổi thơ của nhiều người. Đây là một trò chơi cực kì hấp dẫn, đã chơi là không dễ dàng dứt ra được. Hy vọng bạn có được những phút giây thư giãn khi tham gia trò chơi này.</span></p>
+    </div>
+    <!-- /.content-wrapper -->
+
+
+</div>
+<!-- ./wrapper -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+        crossorigin="anonymous"></script>
+
+<script src="https://kit.fontawesome.com/f0dd9d2117.js" crossorigin="anonymous"></script>
+<!-- Mini script add in footer -->
+<!-- Main js -->
+<script src="https://pikachu.123-games.org/js/main.js"></script>
+
+<script>
+if(getCookiePWA('isPWA') == '1') {
+    document.getElementById("menuBarWos").style.visibility = "visible";
+}
+</script>
+
+<!-- PWA Display Promt Install -->
+<div class="add-button" id="PWA_bg" style="opacity: 1;">
+    <center>
+    <div class="PWA_close" id="PWA_close">
+        <img width="24px" src="/images/close.png" style="cursor: pointer;">
+    </div>    
+    <div class="PWA_Content">
+        <div class="PWA_Content_title">
+            <script>if(navigator.userAgent.indexOf("coc_coc") !== -1){ document.write('CỐC CỐC '); } else { document.write('GOOGLE CHROME '); } </script>
+            KHUYẾN NGHỊ NGƯỜI DÙNG THÊM GAME VÀO MÀN HÌNH
+        </div>
+
+        <div style="padding: 5px; padding-bottom: 10px; font-size: 18px;">
+            <script>   
+            var ua = navigator.userAgent.toLowerCase();
+            var isAndroid = ua.indexOf("android") > -1;
+            if(isAndroid) {
+                  document.write('<img src = "https://findicons.com/files/icons/1156/fugue/16/tick.png"> Để chơi Game dễ dàng hơn trên Android hãy chọn THÊM VÀO MÀN HÌNH CHÍNH để tạo biểu tượng <img src="/pwa/36x36.png" width="28px"><br><br>');
+            }  
+           else  
+           {    
+            if(navigator.userAgent.indexOf("coc_coc") !== -1){
+                document.write('<img src = "https://findicons.com/files/icons/1156/fugue/16/tick.png"> Để chơi Game dễ dàng hơn hãy chọn [Cài đặt] để tạo biểu tượng <img src="/pwa/36x36.png" width="28px"><br><br>');
+                document.write('<img src = "https://findicons.com/files/icons/1156/fugue/16/tick.png"> <img src="/pwa/36x36.png" width="28px"> giúp bạn tăng 75% tốc độ để chơi Game mượt mà hơn<br /><br />');
+            } else {
+                document.write('<img src = "https://findicons.com/files/icons/1156/fugue/16/tick.png"> Để chơi Game dễ dàng hơn hãy chọn [Cài đặt] để tạo biểu tượng <img src="/pwa/36x36.png" width="28px"><br><br>');
+                document.write('<img src = "https://findicons.com/files/icons/1156/fugue/16/tick.png"> <img src="/pwa/36x36.png" width="28px"> giúp bạn tăng 75% tốc độ để chơi Game mượt mà hơn<br /><br />');
+            }
+            }          
+            </script>  
+        </div>        
+    </div>
+    </center>
+</div>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/sw.js');
+}
+
+let deferredPrompt;
+const addBtn = document.querySelector('.add-button');
+addBtn.style.display = 'none';
+var PWAgetData = 1;
+var PWAgetStatus = 0;
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  addBtn.style.display = 'block';
+
+  addBtn.addEventListener('click', (e) => {
+    addBtn.style.display = 'none';
+    deferredPrompt.prompt();
+    deferredPrompt.userChoice.then((choiceResult) => {
+        var PWAHttp = new XMLHttpRequest();
+        var currentLocation = window.location;        
+        if (choiceResult.outcome === 'accepted') {
+          console.log('User accepted the A2HS prompt');
+          var pwaurl='https://pikachu.123-games.org/logs/index.php?device=PC_gamevui&stt=1&url='+currentLocation;
+        } else {
+          console.log('User dismissed the A2HS prompt');
+          var pwaurl='https://pikachu.123-games.org/logs/index.php?device=PC_gamevui&stt=0&url='+currentLocation;
+        }
+        
+        if(PWAgetData == 1 && choiceResult.outcome !== 'accepted') {
+            PWAgetData = 0;
+            PWAHttp.open("GET", pwaurl);
+            PWAHttp.send();
+        }
+        
+        if(PWAgetStatus == 0 && choiceResult.outcome === 'accepted') {
+            PWAgetStatus = 1;
+            PWAHttp.open("GET", pwaurl);
+            PWAHttp.send();
+        }        
+      });
+  });
+});
+
+window.addEventListener('appinstalled', (evt) => {
+  console.log('a2hs installed');
+});
+</script>
+
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"6c80986ad6fe42bd8f637ffde886b73c","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

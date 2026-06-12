@@ -1,0 +1,196 @@
+/*
+ * ═══════════════════════════════════════════════════════════════════════════
+ *  RPG CONTROLS STYLE  –  Dark-Teal / Matte-Gold / Sharp-Serif
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* ─── Design tokens ─────────────────────────────────────────────────────── */
+:root {
+    /* Cinzel Decorative: proper mixed-case serif (small-caps for lowercase = RPG look) */
+    --font-rpg:    'fontpikachu', Georgia, serif;
+    --font-num:    'fontpikachu', fontpikachu, Georgia, serif;
+    --clr-text:    #B58516;           /* matte gold / antique brass          */
+    --clr-stroke:  #081D24;           /* dark teal-black metal stroke        */
+    --clr-shadow:  rgba(0, 0, 0, .6); /* drop-shadow for 3-D lift effect     */
+    --clr-bg:      #0C3E4A;           /* petroleum / dark teal background    */
+    --clr-hover:   #DBA820;           /* brighter gold on hover              */
+}
+
+/* ─── Shared RPG text treatment ─────────────────────────────────────────── */
+/*   Thin sharp stroke (dark teal-black) + simple 3-D drop shadow           */
+#change_sound, #change_block, #gReplay,
+#solveBtn,
+.speed-wrap label, #speedLabel {
+    color:               var(--clr-text);
+    -webkit-text-stroke: 0.8px var(--clr-stroke);
+    paint-order:         stroke fill;
+    text-shadow:         1px 2px 2px var(--clr-shadow);
+}
+
+/* ─── Table: remove default border-spacing so rows touch each other ─────── */
+#maintable {
+    border-spacing: 0 !important;
+}
+
+/* ─── Status panel: shift up to re-align numbers with background labels ──── */
+/*
+ * Moving controls-row to the top of the table pushes the game-board row
+ * down by ~controls_row_height px.  The background image labels (BÀN,
+ * LƯỢT ĐỔI, ĐIỂM) are painted at fixed positions on bgpikachu.jpg, so
+ * the absolutely-positioned .status div must be offset by the same amount
+ * in the opposite direction to restore alignment.
+ *
+ * controls row height  =  top-pad(4) + button-height(~27) + bot-pad(4)  ≈ 35 px
+ */
+.status div {
+    top: 230px !important;
+}
+
+/* ─── Controls row ───────────────────────────────────────────────────────── */
+td.controls-row {
+    display:     flex !important;
+    align-items: center;
+    gap:         6px;
+    flex-wrap:   nowrap;
+    /* left padding pushes buttons right, away from the Pikachu logo background text */
+    padding:     4px 16px 4px 55px !important;
+}
+
+/* ─── Game buttons  (Tắt âm thanh / Đổi vị trí / Chơi lại) ─────────────── */
+#change_sound, #change_block, #gReplay {
+    /* Remove PNG sprites */
+    background-image: none        !important;
+    background-color: transparent !important;
+
+    /* Typography */
+    font-size:      14px !important;
+    font-family:    var(--font-rpg) !important;
+    font-weight:    700;
+    letter-spacing: 0.4px;
+
+    /* Reset image-era sizing & offsets */
+    width:    auto   !important;
+    height:   auto   !important;
+    position: static !important;
+    top:      auto   !important;
+    margin:   0      !important;
+
+    border:  none;
+    padding: 5px 10px;
+    cursor:  pointer;
+    text-transform: uppercase;   /* keep HTML value casing: "Tắt âm thanh" not "TẮT ÂM THANH" */
+    transition: color .15s, text-shadow .15s;
+}
+
+/* Kill .soundOn / .soundOff background overrides */
+#change_sound.soundOn,
+#change_sound.soundOff {
+    background-image: none        !important;
+    background-color: transparent !important;
+}
+
+/* Hover: brighten gold + add warm glow */
+#change_sound:hover, #change_block:hover, #gReplay:hover {
+    color: var(--clr-hover);
+    text-shadow:
+        1px 2px 2px var(--clr-shadow),
+        0 0 8px rgba(219, 168, 32, .55);
+}
+
+/* ─── Solver right group ────────────────────────────────────────────────── */
+.solver-right {
+    margin-left: 30px;   /* fixed gap instead of auto → closer to game buttons */
+    display:     inline-flex;
+    align-items: center;
+    gap:         6px;
+    white-space: nowrap;
+}
+
+/* ▶ Play / ■ Dừng */
+#solveBtn {
+    font-family:      var(--font-rpg) !important;
+    font-size:        14px            !important;
+    font-weight:      700;
+    letter-spacing:   0.4px;
+    background-image: none        !important;
+    background-color: transparent !important;
+    border:           1px solid rgba(181, 133, 22, 0.5) !important;
+    border-radius:    5px          !important;
+    padding:          4px 12px;
+    cursor:           pointer;
+    text-transform:   uppercase;  /* PLAY always all-caps */
+    position: static  !important;
+    top:      auto    !important;
+    width:    auto    !important;
+    height:   auto    !important;
+    transition: color .15s, text-shadow .15s, border-color .15s;
+}
+#solveBtn:hover {
+    color: var(--clr-hover);
+    border-color: rgba(219, 168, 32, 0.8) !important;
+    text-shadow:
+        1px 2px 2px var(--clr-shadow),
+        0 0 8px rgba(219, 168, 32, .55);
+}
+
+/* Solving state: shift to ember-red */
+#solveBtn.solving {
+    color: #D45A1A;
+    -webkit-text-stroke: 0.8px #1A0800;
+    text-shadow:
+        1px 2px 2px rgba(0,0,0,.7),
+        0 0 10px rgba(220, 80, 20, .5);
+    animation: pulse-solve 1.2s ease-in-out infinite;
+}
+@keyframes pulse-solve {
+    0%, 100% { opacity: 1;    }
+    50%       { opacity: 0.72; }
+}
+
+/* ─── Speed slider ──────────────────────────────────────────────────────── */
+.speed-wrap {
+    display:     inline-flex;
+    align-items: center;
+    gap:         5px;
+}
+.speed-wrap label {
+    font-family:         var(--font-rpg);
+    font-size:           14px;
+    font-weight:         700;
+    letter-spacing:      0.4px;
+    color:               var(--clr-text);
+    user-select:         none;
+    text-transform:      uppercase;
+    -webkit-text-stroke: 0.8px var(--clr-stroke);
+    paint-order:         stroke fill;
+    text-shadow:         1px 2px 2px var(--clr-shadow);
+}
+#speedSlider {
+    width:        82px;
+    cursor:       pointer;
+    accent-color: #B58516;
+    vertical-align: middle;
+    filter: sepia(.4) hue-rotate(160deg) saturate(1.5);
+}
+#speedLabel {
+    font-family:         var(--font-rpg);
+    font-size:           14px;
+    font-weight:         700;
+    letter-spacing:      0.4px;
+    min-width:           28px;
+    text-transform:      none;
+}
+
+/* ─── Solver status text ────────────────────────────────────────────────── */
+#solverStatus {
+    display: none;
+    font-family:   var(--font-rpg);
+    font-size:     10px;
+    color:         #5BA8BC;
+    white-space:   nowrap;
+    overflow:      hidden;
+    text-overflow: ellipsis;
+    max-width:     200px;
+    text-shadow:   0 1px 3px rgba(0,0,0,.5);
+    letter-spacing: 0.3px;
+}

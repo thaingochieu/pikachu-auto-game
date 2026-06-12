@@ -1,0 +1,78 @@
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Game Pikachu – 9 màn</title>
+
+    <!-- RPG fantasy font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&display=swap" rel="stylesheet">
+
+    <script type="text/javascript" src="css_js/jhCore-1.54.js"></script>
+    <link type="text/css" rel="Stylesheet" href="css_js/style.css">
+    <link type="text/css" rel="Stylesheet" href="css_js/solver.css">
+
+    <script type="text/javascript">
+        var oStaticURL = '';
+        jh.ready(function () {
+            jh("#maintable").attr("class", "mt" + Math.round(Math.random(4) + 1));
+            loadImage();
+        });
+    </script>
+</head>
+
+<body>
+    <div id="loading" class="style11" align="center">
+        <table id="maintable" width="956" align="center"
+               style="visibility:visible; border:1px dashed #fff;" class="mt1">
+            <tbody>
+            <!-- ── Controls ───────────────────────────────────────────────── -->
+            <tr>
+                <td></td>
+                <td class="controls-row" colspan="2">
+                    <input type="button" id="change_sound" class="soundOn"
+                           value="Tắt tiếng" onclick="el.changesound()">
+                    <input type="button" id="change_block"
+                           value="Đổi vị trí" onclick="change_block()">
+                    <input type="button" id="gReplay"
+                           value="Chơi lại" onclick="el.disp_confirm()">
+
+                    <span class="solver-right">
+                        <span id="solverStatus"></span>
+                        <span class="speed-wrap">
+                            <label for="speedSlider">Tốc độ</label>
+                            <input type="range" id="speedSlider"
+                                   min="0.5" max="5" step="0.5" value="1">
+                            <span id="speedLabel">1×</span>
+                        </span>
+                        <input type="button" id="solveBtn"
+                               value="▶ Play" onclick="toggleSolver()">
+                    </span>
+                </td>
+            </tr>
+            <!-- ── Game board ─────────────────────────────────────────────── -->
+            <tr>
+                <td class="status">
+                    <div align="center">
+                        <span id="level">1</span>
+                        <span id="blood" style="">10</span>
+                        <span id="score">0</span>
+                    </div>
+                </td>
+                <td id="board" class="playing"></td>
+                <td class="timebar" valign="bottom">
+                    <div id="timebar" style="height:448px;"></div>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <audio id="audiosound4">
+        <source src="sound/sound4.mp3">
+        <source src="sound/sound4.ogg">
+    </audio>
+
+    <script type="text/javascript" src="css_js/pikachuold2.js"></script>
+    <script type="text/javascript" src="css_js/solver.js"></script>
+</body>
+</html>
